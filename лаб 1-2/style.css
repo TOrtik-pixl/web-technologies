@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    color: #222;
+    background-color: #ffffff;
+}
+
+header {
+    padding: 20px 40px;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    color: #222;
+    margin-right: 20px;
+}
+
+nav a:hover {
+    color: #ff7a2f;
+}
+
+main {
+    padding: 0 40px 40px;
+}
+
+img {
+    width: 700px;
+    height: auto;
+    display: block;
+    margin-bottom: 30px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 16px;
+    color: #333;
+}
+
+ul {
+    margin-left: 20px;
+}
+
+li {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #222;
+    padding: 10px;
+    text-align: left;
+    font-size: 15px;
+}
+
+th {
+    font-weight: 700;
+    text-align: center;
+}
+
+form {
+    max-width: 500px;
+    margin-top: 20px;
+}
+
+label {
+    display: block;
+    font-weight: 700;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 15px;
+    border: 1px solid #888;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+}
+
+select {
+    padding: 8px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 15px;
+    border: 1px solid #888;
+}
+
+textarea {
+    width: 100%;
+    padding: 8px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 15px;
+    border: 1px solid #888;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 30px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+    background-color: #3f51b5;
+    border: none;
+}
+
+button:hover {
+    background-color: #303f9f;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    padding: 20px 40px;
+}
+
+footer p {
+    color: white;
+}
+
+footer a {
+    text-decoration: none;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    color: white;
+}
+
+footer a:hover {
+    color: #ff7a2f;
+}

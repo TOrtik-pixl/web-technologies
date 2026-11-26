@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обратная связь — Food Construct</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="print.css" media="print">
+</head>
+<body>
+
+    <header>
+        <h1>Food Construct</h1>
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="lunch.html">Собрать ланч</a>
+            <a href="feedback.html" class="active">Обратная связь</a>
+            <a href="login.html">Войти</a>
+            <a href="index.html#contacts">Контакты</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Форма обратной связи</h2>
+
+        <form action="https://httpbin.org/post" method="post">
+
+            <label for="fio">ФИО</label>
+            <input type="text" id="fio" name="fio">
+
+            <label for="email">Адрес электронной почты</label>
+            <input type="email" id="email" name="email" placeholder="Введите email">
+
+            <p>Откуда вы узнали о нас?</p>
+            <label>
+                <input type="radio" name="source" checked>
+                Рассказали друзья
+            </label>
+            <label>
+                <input type="radio" name="source">
+                Реклама в интернете
+            </label>
+
+            <label for="category">Категория обращения</label>
+            <select id="category" name="category">
+                <option>Предложение</option>
+                <option>Жалоба</option>
+                <option>Вопрос</option>
+                <option>Благодарность</option>
+            </select>
+
+            <label for="message">Текст сообщения</label>
+            <textarea id="message" name="message" rows="10"></textarea>
+
+            <label for="file">Вложение</label>
+            <input type="file" id="file" name="file">
+
+            <label>
+                <input type="checkbox" name="agree">
+                Даю согласие на обработку персональных данных
+            </label>
+
+            <button type="submit">Отправить</button>
+
+        </form>
+    </main>
+
+    <footer id="contacts">
+        <p>Позвонить нам <a href="tel:+70000000000">+7-000-000-00-00</a></p>
+    </footer>
+
+</body>
+</html>

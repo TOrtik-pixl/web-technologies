@@ -53,6 +53,7 @@ main {
 
 img {
     width: 700px;
+    max-width: 100%;
     height: auto;
     display: block;
     margin-bottom: 30px;
@@ -222,6 +223,10 @@ footer a:hover {
 }
 
 @media (max-width: 400px) {
+    th {
+        overflow-wrap: anywhere;
+    }
+
     th, td {
         font-size: 11px;
         padding: 6px;

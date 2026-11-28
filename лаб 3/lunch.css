@@ -27,7 +27,7 @@ main section h2 {
 
 .dish img {
     width: 100%;
-    height: 160px;
+    aspect-ratio: 1;
     object-fit: cover;
     border-radius: 35px;
     margin-bottom: 15px;
@@ -46,9 +46,8 @@ main section h2 {
 }
 
 .dish .weight {
-    color: #888;
+    color: #666;
     font-size: 14px;
-    margin-bottom: 15px;
 }
 
 .dish button {
@@ -60,13 +59,85 @@ main section h2 {
     cursor: pointer;
     font-weight: 700;
     font-size: 15px;
-    margin-top: 0;
+    margin-top: 15px;
     transition: background-color 0.2s;
 }
 
 .dish:hover button {
     background-color: tomato;
     color: #fff;
+}
+
+.order {
+    max-width: 920px;
+    margin: 48px auto 0;
+}
+
+.order h2 {
+    text-align: center;
+}
+
+.order-form {
+    display: flex;
+    gap: 32px clamp(30px, 8vw, 110px);
+    max-width: none;
+    margin-top: 30px;
+}
+
+.order-column {
+    flex: 1;
+    min-width: 0;
+}
+
+.order-column h3 {
+    font-size: 20px;
+    margin-bottom: 22px;
+}
+
+.order-form select {
+    width: 100%;
+}
+
+.order-form textarea {
+    resize: vertical;
+}
+
+.order-option {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    font-weight: 400;
+}
+
+.order-delivery {
+    border: 0;
+    margin-top: 16px;
+}
+
+.order-hint {
+    margin-top: 5px;
+    font-size: 14px;
+    font-style: italic;
+}
+
+.order-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.order-actions button {
+    flex: 1;
+    margin: 0;
+    padding: 8px 14px;
+    border: 1px solid #333;
+    background: #fff;
+    color: #222;
+}
+
+.order-actions button:hover {
+    background: #f1eee9;
 }
 
 @media (max-width: 800px) {
@@ -105,5 +176,9 @@ main section h2 {
 
     .dishes {
         grid-template-columns: 1fr;
+    }
+
+    .order-form {
+        flex-direction: column;
     }
 }

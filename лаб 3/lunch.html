@@ -29,25 +29,25 @@
             <h2>Выберите суп</h2>
             <div class="dishes">
                 <div class="dish">
-                    <img src="images\Borsh.jpg" alt="Борщ">
+                    <img src="images/Borsh.jpg" alt="Борщ">
                     <p class="price">220₽</p>
                     <p class="name">Борщ украинский</p>
                     <p class="weight">300 мл</p>
-                    <button>Добавить</button>
+                    <button type="button">Добавить</button>
                 </div>
                 <div class="dish">
-                    <img src="images\Tom-in.jpg" alt="Том Ям">
+                    <img src="images/Tom-in.jpg" alt="Том Ям">
                     <p class="price">320₽</p>
                     <p class="name">Том Ям с креветками</p>
                     <p class="weight">350 мл</p>
-                    <button>Добавить</button>
+                    <button type="button">Добавить</button>
                 </div>
                 <div class="dish">
-                    <img src="images\soup.jpg" alt="Норвежский суп">
+                    <img src="images/soup.jpg" alt="Норвежский суп">
                     <p class="price">270₽</p>
                     <p class="name">Норвежский суп с лососем</p>
                     <p class="weight">300 мл</p>
-                    <button>Добавить</button>
+                    <button type="button">Добавить</button>
                 </div>
             </div>
         </section>
@@ -56,25 +56,25 @@
             <h2>Выберите главное блюдо</h2>
             <div class="dishes">
                 <div class="dish">
-                    <img src="images\lasagna.jpg" alt="Лазанья">
+                    <img src="images/lasagna.jpg" alt="Лазанья">
                     <p class="price">385₽</p>
                     <p class="name">Лазанья с говядиной и сыром</p>
                     <p class="weight">400 г</p>
-                    <button>Добавить</button>
+                    <button type="button">Добавить</button>
                 </div>
                 <div class="dish">
-                    <img src="images\chicken.jpg" alt="Курица терияки">
+                    <img src="images/chicken.jpg" alt="Курица терияки">
                     <p class="price">340₽</p>
                     <p class="name">Курица терияки с рисом</p>
                     <p class="weight">380 г</p>
-                    <button>Добавить</button>
+                    <button type="button">Добавить</button>
                 </div>
                 <div class="dish">
-                    <img src="images\salmon.jpg" alt="Стейк лосося">
+                    <img src="images/salmon.jpg" alt="Стейк лосося">
                     <p class="price">590₽</p>
                     <p class="name">Стейк из лосося с овощами на гриле</p>
                     <p class="weight">320 г</p>
-                    <button>Добавить</button>
+                    <button type="button">Добавить</button>
                 </div>
             </div>
         </section>
@@ -83,27 +83,107 @@
             <h2>Выберите напиток</h2>
             <div class="dishes">
                 <div class="dish">
-                    <img src="images\orange_juise.jpg" alt="Апельсиновый сок">
+                    <img src="images/orange_juise.jpg" alt="Апельсиновый сок">
                     <p class="price">120₽</p>
                     <p class="name">Апельсиновый сок</p>
                     <p class="weight">300 мл</p>
-                    <button>Добавить</button>
+                    <button type="button">Добавить</button>
                 </div>
                 <div class="dish">
-                    <img src="images\apple juice.jpg" alt="Яблочный сок">
+                    <img src="images/apple%20juice.jpg" alt="Яблочный сок">
                     <p class="price">90₽</p>
                     <p class="name">Яблочный сок</p>
                     <p class="weight">300 мл</p>
-                    <button>Добавить</button>
+                    <button type="button">Добавить</button>
                 </div>
                 <div class="dish">
-                    <img src="images\carrot_juice.jpg" alt="Морковный сок">
+                    <img src="images/carrot_juice.jpg" alt="Морковный сок">
                     <p class="price">110₽</p>
                     <p class="name">Морковный сок</p>
                     <p class="weight">300 мл</p>
-                    <button>Добавить</button>
+                    <button type="button">Добавить</button>
                 </div>
             </div>
+        </section>
+
+        <section class="order" aria-labelledby="order-heading">
+            <h2 id="order-heading">Сделать заказ</h2>
+            <form class="order-form" action="https://httpbin.org/post" method="post">
+                <div class="order-column">
+                    <h3>Ваш заказ</h3>
+
+                    <label for="order-soup">Суп</label>
+                    <select id="order-soup" name="soup">
+                        <option value="">-- Выберите суп --</option>
+                        <option value="borscht">Борщ украинский</option>
+                        <option value="tom-yum">Том Ям с креветками</option>
+                        <option value="norwegian-soup">Норвежский суп с лососем</option>
+                    </select>
+
+                    <label for="order-main">Главное блюдо</label>
+                    <select id="order-main" name="main">
+                        <option value="">-- Выберите главное блюдо --</option>
+                        <option value="lasagna">Лазанья с говядиной и сыром</option>
+                        <option value="teriyaki-chicken">Курица терияки с рисом</option>
+                        <option value="salmon-steak">Стейк из лосося с овощами на гриле</option>
+                    </select>
+
+                    <label for="order-drink">Напиток</label>
+                    <select id="order-drink" name="drink">
+                        <option value="">-- Выберите напиток --</option>
+                        <option value="orange-juice">Апельсиновый сок</option>
+                        <option value="apple-juice">Яблочный сок</option>
+                        <option value="carrot-juice">Морковный сок</option>
+                    </select>
+
+                    <label for="order-comment">Комментарии к заказу</label>
+                    <textarea id="order-comment" name="comment" rows="5"></textarea>
+                </div>
+
+                <div class="order-column">
+                    <h3>Ваши данные</h3>
+
+                    <label for="customer-name">Имя</label>
+                    <input type="text" id="customer-name" name="name" autocomplete="name" required>
+
+                    <label for="customer-email">Email</label>
+                    <input type="email" id="customer-email" name="email" autocomplete="email" required>
+
+                    <label class="order-option">
+                        <input type="checkbox" name="subscribe" value="1" checked>
+                        Получать информацию о скидках и акциях
+                    </label>
+
+                    <label for="customer-phone">Номер телефона</label>
+                    <input type="tel" id="customer-phone" name="phone" autocomplete="tel" required>
+
+                    <label for="delivery-address">Адрес доставки</label>
+                    <input type="text" id="delivery-address" name="delivery_address"
+                        autocomplete="address-line1" aria-describedby="address-hint" required>
+                    <p class="order-hint" id="address-hint">Доставка осуществляется только по Москве</p>
+
+                    <fieldset class="order-delivery">
+                        <legend>Время доставки</legend>
+                        <label class="order-option">
+                            <input type="radio" name="delivery_type" value="asap" required>
+                            Как можно скорее
+                        </label>
+                        <label class="order-option">
+                            <input type="radio" name="delivery_type" value="scheduled">
+                            К указанному времени
+                        </label>
+                        <label for="delivery-time">Укажите время доставки</label>
+                        <input type="time" id="delivery-time" name="delivery_time" min="07:00" max="23:00"
+                            aria-describedby="time-hint">
+                        <p class="order-hint" id="time-hint">Доступное время доставки с 7:00 до 23:00</p>
+                    </fieldset>
+
+                    <div class="order-actions">
+                        <button type="reset">Сбросить</button>
+                        <button type="submit">Отправить</button>
+                    </div>
+                </div>
+            </form>
         </section>
 
     </main>

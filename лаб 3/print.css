@@ -1,7 +1,8 @@
 header,
 footer,
 nav,
-button {
+button,
+.order {
     display: none;
 }
 
@@ -14,6 +15,10 @@ body {
 
 main {
     padding: 0;
+}
+
+.dish {
+    filter: none;
 }
 
 img {

@@ -174,7 +174,7 @@
                         </label>
                         <label for="delivery-time">Укажите время доставки</label>
                         <input type="time" id="delivery-time" name="delivery_time" min="07:00" max="23:00"
-                            aria-describedby="time-hint">
+                            aria-describedby="time-hint" disabled>
                         <p class="order-hint" id="time-hint">Доступное время доставки с 7:00 до 23:00</p>
                     </fieldset>
 
@@ -192,5 +192,25 @@
         <p>Позвонить нам <a href="tel:+70000000000">+7-000-000-00-00</a></p>
     </footer>
 
+    <script>
+        const orderForm = document.querySelector('.order-form');
+        const deliveryMode = orderForm.elements.namedItem('delivery_type');
+        const deliveryTime = orderForm.elements.namedItem('delivery_time');
+
+        function updateDeliveryTime() {
+            const isScheduled = deliveryMode.value === 'scheduled';
+            deliveryTime.disabled = !isScheduled;
+            deliveryTime.required = isScheduled;
+        }
+
+        orderForm.addEventListener('change', (event) => {
+            if (event.target.name === 'delivery_type') {
+                updateDeliveryTime();
+            }
+        });
+        orderForm.addEventListener('reset', () => setTimeout(updateDeliveryTime, 0));
+        window.addEventListener('pageshow', updateDeliveryTime);
+        updateDeliveryTime();
+    </script>
 </body>
 </html>
